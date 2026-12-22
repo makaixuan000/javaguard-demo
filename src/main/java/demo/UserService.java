@@ -2,6 +2,7 @@ package demo;
 
 public class UserService {
     public String getUserName(String name) {
+        if(null !=name)
         return name.toUpperCase();
     }
 
